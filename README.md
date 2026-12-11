@@ -359,6 +359,10 @@ Yichao Liang, Dat Nguyen, Cambridge Yang, Tianyang Li, Joshua B. Tenenbaum, Carl
 Enshen Zhou<sup>1,2,*</sup>, Jingkun An<sup>1,*</sup>, Cheng Chi<sup>2,*</sup><br>
 <sup>1</sup>Beihang University, <sup>2</sup>Beijing Academy of Artificial Intelligence
 
+* [**PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI**](https://arxiv.org/abs/2505.12707) [**arXiv 2025.05**]<br>
+Yingchen He, Christian D. Weilbach, Martyna E. Wojciechowska, Yiyuan Sun, Jason Yoo, Yuxuan Zhang, Oluwanifemi A. Adekanye, Chia-Hong Hsu, Vasileios Lioutas, and Frank Wood<br>
+University of British Columbia
+
 * [**RoboSpatial: Teaching Spatial Understanding to 2D and 3D Vision-Language Models for Robotics**](https://arxiv.org/abs/2411.16537) [**CVPR 2025 (Oral)**] [[**Project Page**](https://chanh.ee/RoboSpatial/)] [[**Code**](https://github.com/NVlabs/RoboSpatial)]<br>
 Chan Hee Song<sup>1</sup>, Valts Blukis<sup>2</sup>, Jonathan Tremblay<sup>2</sup>, Stephen Tyree<sup>2</sup>, Yu Su<sup>1</sup>, Stan Birchfield<sup>2</sup><br>
 <sup>1</sup>The Ohio State University, <sup>2</sup>NVIDIA
