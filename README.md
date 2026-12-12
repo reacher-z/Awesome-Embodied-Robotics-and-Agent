@@ -701,6 +701,10 @@ Haolin Yang<sup>1,2,*</sup>, Yuxing Long<sup>1,2,*</sup>, Zhuoyuan Yu<sup>1,2</s
 Enshen Zhou<sup>1,2,*</sup>, Jingkun An<sup>1,*</sup>, Cheng Chi<sup>2,*</sup><br>
 <sup>1</sup>Beihang University, <sup>2</sup>Beijing Academy of Artificial Intelligence
 
+* [**PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI**](https://arxiv.org/abs/2505.12707) [**arXiv 2025.05**]<br>
+Yingchen He, Christian D. Weilbach, Martyna E. Wojciechowska, Yiyuan Sun, Jason Yoo, Yuxuan Zhang, Oluwanifemi A. Adekanye, Chia-Hong Hsu, Vasileios Lioutas, and Frank Wood<br>
+University of British Columbia
+
 * [**DivScene: Benchmarking LVLMs for Object Navigation with Diverse Scenes and Objects**](https://arxiv.org/abs/2410.02730) [**arXiv 2024**] [[**Project page**](https://zhaowei-wang-nlp.github.io/divscene-project-page/)]<br>
 Zhaowei Wang<sup>1</sup>, Hongming Zhang<sup>2</sup>, Tianqing Fang<sup>1,2</sup>, Ye Tian<sup>3</sup>, Yue Yang<sup>4</sup>, Kaixin Ma<sup>2</sup>, Xiaoman Pan<sup>2</sup>, Yangqiu Song<sup>1</sup>, Dong Yu<sup>2</sup><br>
 <sup>1</sup>CSE Department, HKUST&nbsp;&nbsp;<sup>2</sup>Tencent AI Lab, Bellevue, USA&nbsp;&nbsp;<sup>3</sup>Robotics X, Tencent&nbsp;&nbsp;<sup>4</sup>University of Pennsylvania
