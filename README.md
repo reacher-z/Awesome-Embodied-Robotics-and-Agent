@@ -678,6 +678,9 @@ Beijing Institute for General Artificial Intelligence (BIGAI)
 
 > ### Interactive Embodied Learning
 
+* [**PLAICraft: Large-Scale Time-Aligned Vision-Speech-Action Dataset for Embodied AI**](https://arxiv.org/abs/2505.12707) [**arXiv 2025.05**]<br>
+Yingchen He, Christian D. Weilbach, Martyna E. Wojciechowska, Yuxuan Zhang, Frank Wood<br>
+
 * [**CombatVLA: An Efficient Vision-Language-Action Model for Combat Tasks in 3D Action Role-Playing Games**](https://arxiv.org/abs/2503.09527) [**ICCV 2025**] [[**Project page**](https://combatvla.github.io/)]<br>
 Peng Chen*, Pi Bu*, Yingyao Wang,  Xinyi Wang, Ziming Wang, Jie Guo, Yingxiu Zhao, Qi Zhu, Jun Song†,  Siran Wang, Jiamang Wang, Bo Zheng<br>
 Alibaba Group
